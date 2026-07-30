@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vedika Beauty Salon and Academy offers premium salon services, bridal makeup, hair care, skin treatments, and certified beauty courses.">
+    <title>Vedika Beauty Salon & Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo" aria-label="Vedika Beauty Salon and Academy home">
+                <span class="logo-mark">V</span>
+                <span class="logo-text">
+                    <strong>Vedika Beauty</strong>
+                    <small>Salon & Academy</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="vlog.html" class="nav-link">Vlog</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="slider">
+                <article class="slide active" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1600&auto=format&fit=crop');">
+                    <div class="hero-content">
+                        <span class="eyebrow">Luxury beauty experiences</span>
+                        <h1>Signature salon care with academy-level expertise.</h1>
+                        <p>From bridal makeup to advanced skin and hair rituals, we create polished looks with personal attention.</p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary">Book Appointment</a>
+                            <a href="services.html" class="btn btn-secondary">Explore Services</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="slide" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1600&auto=format&fit=crop');">
+                    <div class="hero-content">
+                        <span class="eyebrow">Hair artistry</span>
+                        <h2>Modern cuts, color, and restorative treatments.</h2>
+                        <p>Precision styling, smoothening, keratin, and color services designed for healthy, camera-ready hair.</p>
+                        <div class="hero-actions">
+                            <a href="#pricing" class="btn btn-primary">See Pricing</a>
+                            <a href="#contact" class="btn btn-secondary">Talk to Our Team</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="slide" style="background-image: url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1600&auto=format&fit=crop');">
+                    <div class="hero-content">
+                        <span class="eyebrow">Career-focused training</span>
+                        <h2>Certified beauty courses for ambitious professionals.</h2>
+                        <p>Learn practical, industry-ready techniques through structured modules, guided demos, and portfolio support.</p>
+                        <div class="hero-actions">
+                            <a href="#courses" class="btn btn-primary">View Courses</a>
+                            <a href="vlog.html" class="btn btn-secondary">Watch the Vlog</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="hero-floating-card" data-reveal>
+                <span class="card-label">This week at Vedika</span>
+                <h3>Bridal Trial + Hair Styling Consultation</h3>
+                <p>Reserved slots for brides, engagement looks, and pre-function styling with one-on-one recommendations.</p>
+                <div class="floating-meta">
+                    <span><i class="fas fa-star"></i> Premium products</span>
+                    <span><i class="fas fa-clock"></i> Fast booking</span>
+                </div>
+            </aside>
+
+            <div class="slider-controls" aria-label="Hero slider controls">
+                <button id="prev" class="control-btn" type="button" aria-label="Previous slide">&#10094;</button>
+                <button id="next" class="control-btn" type="button" aria-label="Next slide">&#10095;</button>
+            </div>
+            <div class="slider-dots" aria-label="Slide indicators"></div>
+
+            <div class="hero-stats" data-reveal>
+                <div class="stat-card">
+                    <strong>2+</strong>
+                    <span>Years of styling excellence</span>
+                </div>
+                <div class="stat-card">
+                    <strong>1,200+</strong>
+                    <span>Client appointments completed</span>
+                </div>
+                <div class="stat-card">
+                    <strong>30+</strong>
+                    <span>Students trained and certified</span>
+                </div>
+            </div>
+
+            <div class="trust-strip" data-reveal>
+                <span><i class="fas fa-check-circle"></i> Bridal Specialists</span>
+                <span><i class="fas fa-check-circle"></i> Hygienic Studio Setup</span>
+                <span><i class="fas fa-check-circle"></i> Certified Training</span>
+                <span><i class="fas fa-check-circle"></i> Premium Product Range</span>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="section-heading" data-reveal>
+                <span class="section-kicker">About us</span>
+                <h2 class="section-title">A polished salon brand built on trust, technique, and transformation.</h2>
+            </div>
+            <div class="about-layout">
+                <div class="about-copy" data-reveal>
+                    <p>Vedika Beauty Salon & Academy blends premium salon care with practical beauty education. We focus on results that feel elegant, wearable, and confidence-boosting for every client.</p>
+                    <p>Whether you are booking a bridal package, a hair service, or a certification course, our team delivers attentive consultations, hygienic practice, and personalized recommendations.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card" data-reveal>
+                        <i class="fas fa-spa"></i>
+                        <h3>Premium Services</h3>
+                        <p>Hair, makeup, skin, and spa rituals tailored to your occasion and routine.</p>
+                    </div>
+                    <div class="highlight-card" data-reveal>
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Academy Training</h3>
+                        <p>Hands-on courses with certification and portfolio-building support.</p>
+                    </div>
+                    <div class="highlight-card" data-reveal>
+                        <i class="fas fa-award"></i>
+                        <h3>Trusted Results</h3>
+                        <p>Consistent standards, client-first service, and refined finishing touches.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="section-heading center" data-reveal>
+                <span class="section-kicker">Signature services</span>
+                <h2 class="section-title">A curated menu for bridal beauty, hair care, skin wellness, and self-care.</h2>
+                <p class="section-subtitle">Premium care from consultation to final finish.</p>
+            </div>
+
+            <div class="services-container">
+                <article class="service-box" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=700&auto=format" alt="Bridal makeup session">
+                        <span class="category-tag">Makeup</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Bridal & HD Makeup</h3>
+                        <p>Flawless, long-wear looks for weddings, receptions, and high-visibility events.</p>
+                    </div>
+                </article>
+
+                <article class="service-box" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1522338221020-579240d76011?w=700&auto=format" alt="Festive makeup service">
+                        <span class="category-tag">Occasion</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Party & Festive Glam</h3>
+                        <p>Fast, expressive makeup styling that photographs beautifully and lasts through the event.</p>
+                    </div>
+                </article>
+
+                <article class="service-box" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=700&auto=format" alt="Keratin hair treatment">
+                        <span class="category-tag">Hair</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Keratin & Smoothening</h3>
+                        <p>Repair frizz, improve texture, and leave hair sleek, shiny, and manageable.</p>
+                    </div>
+                </article>
+
+                <article class="service-box" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?w=700&auto=format" alt="Professional hair coloring">
+                        <span class="category-tag">Color</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Global Color & Balayage</h3>
+                        <p>Dimensional tones and customized shades using client-friendly color systems.</p>
+                    </div>
+                </article>
+
+                <article class="service-box" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&auto=format" alt="Relaxing spa massage">
+                        <span class="category-tag">Spa</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Body Spa & Massage</h3>
+                        <p>Relaxation-focused spa therapies designed to restore energy and reduce stress.</p>
+                    </div>
+                </article>
+
+                <article class="service-box" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700&auto=format" alt="Skin facial treatment">
+                        <span class="category-tag">Skin</span>
+                    </div>
+                    <div class="service-info">
+                        <h3>Advanced Facial Therapy</h3>
+                        <p>Target dullness, pigmentation, and texture with treatment-led skin solutions.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="section-heading center" data-reveal>
+                <span class="section-kicker">Beauty gallery</span>
+                <h2 class="section-title">A more editorial look for the brand, with real warmth and premium styling energy.</h2>
+                <p class="section-subtitle">Designed to feel aspirational while still approachable for everyday clients.</p>
+            </div>
+
+            <div class="gallery-layout">
+                <article class="gallery-feature" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=900&auto=format" alt="Bride with elegant makeup look">
+                    <div class="gallery-copy">
+                        <span class="card-label">Bridal signature</span>
+                        <h3>Elegant finishes for the moments people remember.</h3>
+                        <p>Soft glam, HD makeup, draping, and hair styling curated for photos, ceremonies, and long event days.</p>
+                    </div>
+                </article>
+
+                <div class="gallery-grid">
+                    <article class="gallery-card tall" data-reveal>
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700&auto=format" alt="Salon beauty portrait">
+                    </article>
+                    <article class="gallery-card" data-reveal>
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700&auto=format" alt="Beauty styling closeup">
+                    </article>
+                    <article class="gallery-card" data-reveal>
+                        <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=700&auto=format" alt="Professional makeup artistry">
+                    </article>
+                    <article class="gallery-card wide" data-reveal>
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1000&auto=format" alt="Confident salon client after makeover">
+                    </article>
+                </div>
+
+                <div class="testimonial-stack">
+                    <article class="testimonial-card" data-reveal>
+                        <span class="quote-mark">"</span>
+                        <p>The bridal makeup looked rich in person and even better in photos. The whole experience felt calm and premium.</p>
+                        <strong>Priya S.</strong>
+                        <small>Bridal client</small>
+                    </article>
+                    <article class="testimonial-card accent" data-reveal>
+                        <span class="quote-mark">"</span>
+                        <p>The academy sessions were practical and confidence-building. I left with portfolio-ready skills and better technique.</p>
+                        <strong>Aisha K.</strong>
+                        <small>Academy student</small>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="offers-section">
+            <div class="offer-banner">
+                <div class="offer-copy">
+                    <span class="offer-tag">This season</span>
+                    <h2>Festive bridal and hair packages with premium finishing.</h2>
+                    <p>Reserve your consultation early for wedding, reception, and celebration bookings.</p>
+                </div>
+                <a href="offers.html" class="btn btn-light">View All Offers</a>
+            </div>
+        </section>
+
+        <section class="price-section" id="pricing">
+            <div class="section-heading center" data-reveal>
+                <span class="section-kicker">Transparent pricing</span>
+                <h2 class="section-title">Popular salon services and academy packages.</h2>
+            </div>
+
+            <div class="price-container">
+                <article class="price-table" data-reveal>
+                    <h3>Hair & Skin</h3>
+                    <ul>
+                        <li><span>Classic Haircut</span> <span>From Rs. 299</span></li>
+                        <li><span>Butterfly Haircut</span> <span>From Rs. 499</span></li>
+                        <li><span>Global Hair Color</span> <span>From Rs. 1,499</span></li>
+                        <li><span>Keratin Treatment</span> <span>From Rs. 2,999</span></li>
+                        <li><span>Hydra Facial</span> <span>From Rs. 1,299</span></li>
+                        <li><span>Body Polishing</span> <span>From Rs. 1,999</span></li>
+                    </ul>
+                </article>
+
+                <article class="price-table featured" data-reveal>
+                    <h3>Makeup Packages</h3>
+                    <ul>
+                        <li><span>Party Makeup</span> <span>From Rs. 1,500</span></li>
+                        <li><span>Engagement Look</span> <span>From Rs. 2,500</span></li>
+                        <li><span>Bridal Makeup</span> <span>From Rs. 6,500</span></li>
+                        <li><span>HD Bridal Makeup</span> <span>From Rs. 9,500</span></li>
+                        <li><span>Sider Makeup</span> <span>From Rs. 2,000</span></li>
+                        <li><span>Hair & Drape Styling</span> <span>From Rs. 1,200</span></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="course-section" id="courses">
+            <div class="section-heading center" data-reveal>
+                <span class="section-kicker">Academy programs</span>
+                <h2 class="section-title">Professional training for aspiring beauticians and salon artists.</h2>
+                <p class="section-subtitle">Learn from working professionals and build real client-ready skills.</p>
+            </div>
+
+            <div class="course-grid">
+                <article class="course-card" data-reveal>
+                    <div class="course-badge">Best Seller</div>
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13df772ad5?w=700&auto=format" alt="Professional makeup course">
+                    <div class="course-info">
+                        <h3>Professional Makeup Mastery</h3>
+                        <p><i class="far fa-clock"></i> 3 Months</p>
+                        <p><i class="fas fa-certificate"></i> Certification included</p>
+                        <div class="price-tag">Rs. 5,000</div>
+                        <a href="#contact" class="btn btn-outline">Enroll Now</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=700&auto=format" alt="Advanced hair styling course">
+                    <div class="course-info">
+                        <h3>Advanced Hair Styling</h3>
+                        <p><i class="far fa-clock"></i> 2 Months</p>
+                        <p><i class="fas fa-certificate"></i> Practical salon training</p>
+                        <div class="price-tag">Rs. 3,500</div>
+                        <a href="#contact" class="btn btn-outline">Enroll Now</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc2069?w=700&auto=format" alt="Skin treatment diploma course">
+                    <div class="course-info">
+                        <h3>Skin & Facial Specialist</h3>
+                        <p><i class="far fa-clock"></i> 2 Months</p>
+                        <p><i class="fas fa-certificate"></i> Diploma pathway</p>
+                        <div class="price-tag">Rs. 4,000</div>
+                        <a href="#contact" class="btn btn-outline">Enroll Now</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="section-heading" data-reveal>
+                <span class="section-kicker">Contact</span>
+                <h2 class="section-title">Book a service or ask about upcoming course admissions.</h2>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-card" data-reveal>
+                    <h3>Visit the salon</h3>
+                    <p>Mon to Sun: 10:00 AM to 8:00 PM</p>
+                    <p>Premium appointments available for bridal and festive bookings.</p>
+                </div>
+                <div class="contact-card" data-reveal>
+                    <h3>Get in touch</h3>
+                    <p><i class="fas fa-phone"></i> +91 98268 55247</p>
+                    <p><i class="fas fa-envelope"></i> hello@vedikabeauty.com</p>
+                    <p><i class="fas fa-location-dot"></i> Your City, India</p>
+                    <a href="https://wa.me/919826855247" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+                </div>
+                <div class="contact-card accent" data-reveal>
+                    <h3>Need quick help?</h3>
+                    <p>Reach out for appointment availability, package recommendations, or course enrollment details.</p>
+                    <a href="mailto:hello@vedikabeauty.com" class="btn btn-primary">Email the Team</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-cta" data-reveal>
+            <div>
+                <span class="card-label">Ready for your next appointment?</span>
+                <h3>Let the brand feel as polished as the service experience.</h3>
+            </div>
+            <a href="#contact" class="btn btn-primary">Book Your Visit</a>
+        </div>
+        <p>Vedika Beauty Salon & Academy</p>
+        <p>Refined beauty services, bridal artistry, and professional beauty education.</p>
+    </footer>
+
+    <a href="https://wa.me/919826855247" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Vedika Beauty on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
